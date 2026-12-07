@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <NewsList>
 <NewsEntry>
+            <date>08.12.2026</date>
+            <text>
+            <![CDATA[
+<color=yellow>Attention</color>
+            ]]>
+            </text>
+        <imgUrl>
+            <![CDATA[
+https://i.imgur.com/fxn0Owx.jpeg
+            ]]>
+            </imgUrl>
+            <link>
+            <![CDATA[
+https://meredian.in/#download
+            ]]>
+            </link>
+</NewsEntry>
+<NewsEntry>
             <date>03.12.2026</date>
             <text>
             <![CDATA[
